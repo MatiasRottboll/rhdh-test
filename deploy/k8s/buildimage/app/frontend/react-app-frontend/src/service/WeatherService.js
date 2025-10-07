@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const APP_URL = "https://springboot-route-demo-project.apps.cluster-db131a98-9636-4a3d-a6a2-2d2e6482e986..dynamic.redhatworkshops.io/api/v1/weather";
+const APP_URL = "https://springboot-route-demo-project.apps.ocp-knowitno.cncs.dk/api/v1/weather";
 const apiKey = 'b0fd3ee5cbdfe01c2cf4308356bd8c17';
 class WeatherService {
 
